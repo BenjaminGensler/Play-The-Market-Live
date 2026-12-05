@@ -1,0 +1,28 @@
+// Fire TV app: a full-screen web view of the game's TV screen.
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.benjamingensler.playthemarket'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.benjamingensler.playthemarket'
+        minSdk 22          // Fire OS 5 and newer
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // Where the game lives. Change this if your GitHub Pages address is different.
+        buildConfigField 'String', 'GAME_URL', '"https://benjamingensler.github.io/play-the-market-live/host.html"'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

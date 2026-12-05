@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play the Market Live · TV</title>
+  <meta name="theme-color" content="#0c0e0d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Fonts: Big Shoulders Display (headlines), IBM Plex Mono (numbers), IBM Plex Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=IBM+Plex+Sans:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/tv.css">
+</head>
+<body>
+  <!-- The TV picture is drawn at 1920 x 1080 and scaled to fit the screen -->
+  <div id="tv"></div>
+  <!-- PeerJS links the phones to this screen; qrcode-generator draws the join code -->
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/host.js"></script>
+</body>
+</html>
